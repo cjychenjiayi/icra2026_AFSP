@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-deepseek
+numpy
+opencv-python
+pandas
+pyyaml
+torch
+torchvision
+transformers
+matplotlib
+scipy
+shapely
+requests
+tqdm
+pillow

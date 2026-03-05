@@ -1,6 +1,5 @@
 
 import os
-os.environ["DEEPSEEK_API_KEY"] = "your_api_key"
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_deepseek import ChatDeepSeek
 from langchain.agents.format_scratchpad.openai_tools import format_to_openai_tool_messages
@@ -9,6 +8,11 @@ from langchain.agents import AgentExecutor
 from tools import astar_path_generate, select_ref_hyperparams, save_scene
 from agent_prompt_template import system_role_template, input_prompt_template
 import json
+
+if not os.getenv("DEEPSEEK_API_KEY"):
+    raise EnvironmentError(
+        "Missing DEEPSEEK_API_KEY. Please export it before running this module."
+    )
 
 llm = ChatDeepSeek(
     model="deepseek-chat",

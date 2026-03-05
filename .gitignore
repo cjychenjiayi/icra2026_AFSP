@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime outputs
+logs/
+*.log
+temp/
+**/temp/
+
+# Data and artifacts
+data/
+outputs/
+checkpoints/
+results/
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.npz
+*.npy
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
