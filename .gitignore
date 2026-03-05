@@ -22,9 +22,6 @@ data/
 outputs/
 checkpoints/
 results/
-*.png
-*.jpg
-*.jpeg
 *.mp4
 *.npz
 *.npy
